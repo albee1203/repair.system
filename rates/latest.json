@@ -1,56 +1,56 @@
 {
-  "date": "2026-12-07",
-  "fetched_at": "2026-12-07T17:47:44+08:00",
+  "date": "2026-12-08",
+  "fetched_at": "2026-12-08T17:38:29+08:00",
   "source": "https://rate.bot.com.tw/xrt/flcsv/0/day",
   "rates": [
     {
       "currency": "USD",
-      "cash_buy": 32.56,
-      "cash_sell": 33.23,
-      "spot_buy": 32.885,
-      "spot_sell": 33.035
+      "cash_buy": 32.58,
+      "cash_sell": 33.25,
+      "spot_buy": 32.905,
+      "spot_sell": 33.055
     },
     {
       "currency": "HKD",
-      "cash_buy": 4.051,
-      "cash_sell": 4.255,
-      "spot_buy": 4.172,
-      "spot_sell": 4.242
+      "cash_buy": 4.055,
+      "cash_sell": 4.259,
+      "spot_buy": 4.176,
+      "spot_sell": 4.246
     },
     {
       "currency": "GBP",
-      "cash_buy": 41.69,
-      "cash_sell": 43.81,
-      "spot_buy": 42.585,
-      "spot_sell": 43.215
+      "cash_buy": 41.66,
+      "cash_sell": 43.78,
+      "spot_buy": 42.555,
+      "spot_sell": 43.185
     },
     {
       "currency": "AUD",
-      "cash_buy": 21.38,
-      "cash_sell": 22.16,
-      "spot_buy": 21.595,
-      "spot_sell": 21.94
+      "cash_buy": 21.29,
+      "cash_sell": 22.07,
+      "spot_buy": 21.505,
+      "spot_sell": 21.85
     },
     {
       "currency": "CAD",
-      "cash_buy": 22.72,
-      "cash_sell": 23.63,
-      "spot_buy": 23.05,
-      "spot_sell": 23.38
+      "cash_buy": 22.66,
+      "cash_sell": 23.57,
+      "spot_buy": 22.99,
+      "spot_sell": 23.32
     },
     {
       "currency": "SGD",
-      "cash_buy": 24.91,
-      "cash_sell": 25.82,
-      "spot_buy": 25.38,
-      "spot_sell": 25.6
+      "cash_buy": 24.93,
+      "cash_sell": 25.84,
+      "spot_buy": 25.4,
+      "spot_sell": 25.62
     },
     {
       "currency": "CHF",
-      "cash_buy": 37.88,
-      "cash_sell": 39.08,
-      "spot_buy": 38.49,
-      "spot_sell": 38.88
+      "cash_buy": 37.77,
+      "cash_sell": 38.97,
+      "spot_buy": 38.38,
+      "spot_sell": 38.77
     },
     {
       "currency": "JPY",
@@ -63,34 +63,34 @@
       "currency": "ZAR",
       "cash_buy": null,
       "cash_sell": null,
-      "spot_buy": 1.857,
-      "spot_sell": 1.947
+      "spot_buy": 1.855,
+      "spot_sell": 1.945
     },
     {
       "currency": "SEK",
       "cash_buy": null,
       "cash_sell": null,
-      "spot_buy": 3.14,
-      "spot_sell": 3.26
+      "spot_buy": 3.13,
+      "spot_sell": 3.25
     },
     {
       "currency": "NZD",
-      "cash_buy": 17.32,
-      "cash_sell": 18.17,
-      "spot_buy": 17.65,
-      "spot_sell": 17.95
+      "cash_buy": 17.34,
+      "cash_sell": 18.19,
+      "spot_buy": 17.67,
+      "spot_sell": 17.97
     },
     {
       "currency": "THB",
-      "cash_buy": 0.8463,
-      "cash_sell": 1.0363,
-      "spot_buy": 0.9567,
-      "spot_sell": 1.0027
+      "cash_buy": 0.8441,
+      "cash_sell": 1.0341,
+      "spot_buy": 0.9545,
+      "spot_sell": 1.0005
     },
     {
       "currency": "PHP",
-      "cash_buy": 0.4474,
-      "cash_sell": 0.5794,
+      "cash_buy": 0.4484,
+      "cash_sell": 0.5804,
       "spot_buy": null,
       "spot_sell": null
     },
@@ -103,15 +103,15 @@
     },
     {
       "currency": "EUR",
-      "cash_buy": 34.97,
-      "cash_sell": 36.31,
-      "spot_buy": 35.485,
-      "spot_sell": 36.085
+      "cash_buy": 34.98,
+      "cash_sell": 36.32,
+      "spot_buy": 35.495,
+      "spot_sell": 36.095
     },
     {
       "currency": "KRW",
-      "cash_buy": 0.02339,
-      "cash_sell": 0.02729,
+      "cash_buy": 0.02324,
+      "cash_sell": 0.02714,
       "spot_buy": null,
       "spot_sell": null
     },
@@ -124,17 +124,17 @@
     },
     {
       "currency": "MYR",
-      "cash_buy": 6.892,
-      "cash_sell": 8.417,
+      "cash_buy": 6.938,
+      "cash_sell": 8.463,
       "spot_buy": null,
       "spot_sell": null
     },
     {
       "currency": "CNY",
-      "cash_buy": 4.85,
-      "cash_sell": 5.012,
-      "spot_buy": 4.917,
-      "spot_sell": 4.977
+      "cash_buy": 4.847,
+      "cash_sell": 5.009,
+      "spot_buy": 4.914,
+      "spot_sell": 4.974
     }
   ]
 }
