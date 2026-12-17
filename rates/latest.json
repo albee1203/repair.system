@@ -1,42 +1,42 @@
 {
   "date": "2026-12-17",
-  "fetched_at": "2026-12-17T03:00:08+08:00",
+  "fetched_at": "2026-12-17T23:13:31+08:00",
   "source": "https://rate.bot.com.tw/xrt/flcsv/0/day",
   "rates": [
     {
       "currency": "USD",
-      "cash_buy": 32.7,
-      "cash_sell": 33.37,
-      "spot_buy": 33.025,
-      "spot_sell": 33.175
+      "cash_buy": 32.72,
+      "cash_sell": 33.39,
+      "spot_buy": 33.045,
+      "spot_sell": 33.195
     },
     {
       "currency": "HKD",
-      "cash_buy": 4.07,
-      "cash_sell": 4.274,
-      "spot_buy": 4.191,
-      "spot_sell": 4.261
+      "cash_buy": 4.072,
+      "cash_sell": 4.276,
+      "spot_buy": 4.193,
+      "spot_sell": 4.263
     },
     {
       "currency": "GBP",
-      "cash_buy": 40.98,
-      "cash_sell": 43.1,
-      "spot_buy": 41.875,
-      "spot_sell": 42.505
+      "cash_buy": 40.99,
+      "cash_sell": 43.11,
+      "spot_buy": 41.885,
+      "spot_sell": 42.515
     },
     {
       "currency": "AUD",
-      "cash_buy": 20.77,
-      "cash_sell": 21.55,
-      "spot_buy": 20.985,
-      "spot_sell": 21.33
+      "cash_buy": 20.87,
+      "cash_sell": 21.65,
+      "spot_buy": 21.085,
+      "spot_sell": 21.43
     },
     {
       "currency": "CAD",
-      "cash_buy": 22.36,
-      "cash_sell": 23.27,
-      "spot_buy": 22.69,
-      "spot_sell": 23.02
+      "cash_buy": 22.42,
+      "cash_sell": 23.33,
+      "spot_buy": 22.75,
+      "spot_sell": 23.08
     },
     {
       "currency": "SGD",
@@ -47,50 +47,50 @@
     },
     {
       "currency": "CHF",
-      "cash_buy": 37.06,
-      "cash_sell": 38.26,
-      "spot_buy": 37.67,
-      "spot_sell": 38.06
+      "cash_buy": 37.23,
+      "cash_sell": 38.43,
+      "spot_buy": 37.84,
+      "spot_sell": 38.23
     },
     {
       "currency": "JPY",
-      "cash_buy": 0.1949,
-      "cash_sell": 0.2077,
-      "spot_buy": 0.2017,
-      "spot_sell": 0.2067
+      "cash_buy": 0.1959,
+      "cash_sell": 0.2087,
+      "spot_buy": 0.2027,
+      "spot_sell": 0.2077
     },
     {
       "currency": "ZAR",
       "cash_buy": null,
       "cash_sell": null,
-      "spot_buy": 1.819,
-      "spot_sell": 1.909
+      "spot_buy": 1.821,
+      "spot_sell": 1.911
     },
     {
       "currency": "SEK",
       "cash_buy": null,
       "cash_sell": null,
-      "spot_buy": 3.05,
-      "spot_sell": 3.17
+      "spot_buy": 3.07,
+      "spot_sell": 3.19
     },
     {
       "currency": "NZD",
-      "cash_buy": 17.12,
-      "cash_sell": 17.97,
-      "spot_buy": 17.45,
-      "spot_sell": 17.75
+      "cash_buy": 17.13,
+      "cash_sell": 17.98,
+      "spot_buy": 17.46,
+      "spot_sell": 17.76
     },
     {
       "currency": "THB",
-      "cash_buy": 0.8438,
-      "cash_sell": 1.0338,
-      "spot_buy": 0.9542,
-      "spot_sell": 1.0002
+      "cash_buy": 0.8427,
+      "cash_sell": 1.0327,
+      "spot_buy": 0.9531,
+      "spot_sell": 0.9991
     },
     {
       "currency": "PHP",
-      "cash_buy": 0.4501,
-      "cash_sell": 0.5821,
+      "cash_buy": 0.4502,
+      "cash_sell": 0.5822,
       "spot_buy": null,
       "spot_sell": null
     },
@@ -103,15 +103,15 @@
     },
     {
       "currency": "EUR",
-      "cash_buy": 34.57,
-      "cash_sell": 35.91,
-      "spot_buy": 35.085,
-      "spot_sell": 35.685
+      "cash_buy": 34.61,
+      "cash_sell": 35.95,
+      "spot_buy": 35.125,
+      "spot_sell": 35.725
     },
     {
       "currency": "KRW",
-      "cash_buy": 0.02266,
-      "cash_sell": 0.02656,
+      "cash_buy": 0.02287,
+      "cash_sell": 0.02677,
       "spot_buy": null,
       "spot_sell": null
     },
@@ -124,17 +124,17 @@
     },
     {
       "currency": "MYR",
-      "cash_buy": 6.888,
-      "cash_sell": 8.413,
+      "cash_buy": 6.891,
+      "cash_sell": 8.416,
       "spot_buy": null,
       "spot_sell": null
     },
     {
       "currency": "CNY",
-      "cash_buy": 4.831,
-      "cash_sell": 4.993,
-      "spot_buy": 4.898,
-      "spot_sell": 4.958
+      "cash_buy": 4.838,
+      "cash_sell": 5.0,
+      "spot_buy": 4.905,
+      "spot_sell": 4.965
     }
   ]
 }
