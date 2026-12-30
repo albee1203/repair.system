@@ -1,42 +1,42 @@
 {
-  "date": "2026-12-30",
-  "fetched_at": "2026-12-30T00:38:43+08:00",
+  "date": "2026-12-31",
+  "fetched_at": "2026-12-31T00:18:43+08:00",
   "source": "https://rate.bot.com.tw/xrt/flcsv/0/day",
   "rates": [
     {
       "currency": "USD",
-      "cash_buy": 32.63,
-      "cash_sell": 33.3,
-      "spot_buy": 32.955,
-      "spot_sell": 33.105
+      "cash_buy": 32.66,
+      "cash_sell": 33.33,
+      "spot_buy": 32.985,
+      "spot_sell": 33.135
     },
     {
       "currency": "HKD",
-      "cash_buy": 4.058,
-      "cash_sell": 4.262,
-      "spot_buy": 4.179,
-      "spot_sell": 4.249
+      "cash_buy": 4.06,
+      "cash_sell": 4.264,
+      "spot_buy": 4.181,
+      "spot_sell": 4.251
     },
     {
       "currency": "GBP",
-      "cash_buy": 40.97,
-      "cash_sell": 43.09,
-      "spot_buy": 41.865,
-      "spot_sell": 42.495
+      "cash_buy": 40.87,
+      "cash_sell": 42.99,
+      "spot_buy": 41.765,
+      "spot_sell": 42.395
     },
     {
       "currency": "AUD",
-      "cash_buy": 21.12,
-      "cash_sell": 21.9,
-      "spot_buy": 21.335,
-      "spot_sell": 21.68
+      "cash_buy": 21.06,
+      "cash_sell": 21.84,
+      "spot_buy": 21.275,
+      "spot_sell": 21.62
     },
     {
       "currency": "CAD",
-      "cash_buy": 22.46,
-      "cash_sell": 23.37,
-      "spot_buy": 22.79,
-      "spot_sell": 23.12
+      "cash_buy": 22.48,
+      "cash_sell": 23.39,
+      "spot_buy": 22.81,
+      "spot_sell": 23.14
     },
     {
       "currency": "SGD",
@@ -47,24 +47,24 @@
     },
     {
       "currency": "CHF",
-      "cash_buy": 37.34,
-      "cash_sell": 38.54,
-      "spot_buy": 37.95,
-      "spot_sell": 38.34
+      "cash_buy": 37.32,
+      "cash_sell": 38.52,
+      "spot_buy": 37.93,
+      "spot_sell": 38.32
     },
     {
       "currency": "JPY",
-      "cash_buy": 0.1939,
-      "cash_sell": 0.2067,
-      "spot_buy": 0.2007,
-      "spot_sell": 0.2057
+      "cash_buy": 0.1946,
+      "cash_sell": 0.2074,
+      "spot_buy": 0.2014,
+      "spot_sell": 0.2064
     },
     {
       "currency": "ZAR",
       "cash_buy": null,
       "cash_sell": null,
-      "spot_buy": 1.801,
-      "spot_sell": 1.891
+      "spot_buy": 1.799,
+      "spot_sell": 1.889
     },
     {
       "currency": "SEK",
@@ -75,22 +75,22 @@
     },
     {
       "currency": "NZD",
-      "cash_buy": 17.27,
-      "cash_sell": 18.12,
-      "spot_buy": 17.6,
-      "spot_sell": 17.9
+      "cash_buy": 17.25,
+      "cash_sell": 18.1,
+      "spot_buy": 17.58,
+      "spot_sell": 17.88
     },
     {
       "currency": "THB",
-      "cash_buy": 0.844,
-      "cash_sell": 1.034,
-      "spot_buy": 0.9544,
-      "spot_sell": 1.0004
+      "cash_buy": 0.8449,
+      "cash_sell": 1.0349,
+      "spot_buy": 0.9553,
+      "spot_sell": 1.0013
     },
     {
       "currency": "PHP",
-      "cash_buy": 0.4487,
-      "cash_sell": 0.5807,
+      "cash_buy": 0.4481,
+      "cash_sell": 0.5801,
       "spot_buy": null,
       "spot_sell": null
     },
@@ -103,15 +103,15 @@
     },
     {
       "currency": "EUR",
-      "cash_buy": 34.4,
-      "cash_sell": 35.74,
-      "spot_buy": 34.915,
-      "spot_sell": 35.515
+      "cash_buy": 34.27,
+      "cash_sell": 35.61,
+      "spot_buy": 34.785,
+      "spot_sell": 35.385
     },
     {
       "currency": "KRW",
-      "cash_buy": 0.02307,
-      "cash_sell": 0.02697,
+      "cash_buy": 0.02306,
+      "cash_sell": 0.02696,
       "spot_buy": null,
       "spot_sell": null
     },
@@ -124,17 +124,17 @@
     },
     {
       "currency": "MYR",
-      "cash_buy": 6.916,
-      "cash_sell": 8.441,
+      "cash_buy": 6.907,
+      "cash_sell": 8.432,
       "spot_buy": null,
       "spot_sell": null
     },
     {
       "currency": "CNY",
-      "cash_buy": 4.854,
-      "cash_sell": 5.016,
-      "spot_buy": 4.921,
-      "spot_sell": 4.981
+      "cash_buy": 4.868,
+      "cash_sell": 5.03,
+      "spot_buy": 4.935,
+      "spot_sell": 4.995
     }
   ]
 }
